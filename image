@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+from skimage.io import imread
+from skimage import color
+import numpy as np
+cimage = imread('https://images.unsplash.com/photo-1580015915218-685fd3cbfa97?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1267&q=80')
+fig, ax = plt.subplots(figsize=(20,20))
+ax.imshow(cimage)
+ax.axis('off')
